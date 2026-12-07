@@ -1,0 +1,14 @@
+# Binarios y compilación
+bin/
+*.o
+*.out
+
+# Bases de datos SQLite generadas en ejecución
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Archivos temporales y del editor
+.DS_Store
+Thumbs.db
